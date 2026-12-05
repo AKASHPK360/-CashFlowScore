@@ -1,0 +1,27 @@
+.DS_Store
+.env
+**/target/
+**/__pycache__/
+**/.venv/
+
+# Secrets
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Python
+*.pyc
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store

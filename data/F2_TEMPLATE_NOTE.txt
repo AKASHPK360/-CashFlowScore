@@ -1,0 +1,1 @@
+f2_batch_input_template.xlsx contains illustrative synthetic finance inputs. Replace all four finance columns with verified business data before using the prototype for any evaluation. The 11 model features retain the 0-100 scales used by the supplied training dataset.
